@@ -9,4 +9,5 @@ authors:
 license: MIT
 version: 0.1.0
 date-released: "2026-12-06"
-repository-code:  "https://github.com/Mahmoud1984-hub/laundry-lci-pipeline"
+doi: "10.5281/zenodo.24890025"
+repository-code: "https://github.com/Mahmoud1984-hub/laundry-lci-pipeline"
