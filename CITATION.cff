@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "laundry-lci-pipeline: reconciling Clax dosing records into a life cycle inventory for hospital laundry"
+type: software
+authors:
+  - family-names: "Amin"
+    given-names: "Mahmoud"
+    affiliation: "Shefaa Al-Orman Oncology Hospital, Luxor, Egypt"
+license: MIT
+version: 0.1.0
+date-released: "2026-12-06"
+repository-code:  "https://github.com/Mahmoud1984-hub/laundry-lci-pipeline"

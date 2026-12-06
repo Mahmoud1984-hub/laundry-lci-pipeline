@@ -1,0 +1,4 @@
+﻿washer,capacity_kg,records_parsed,records_declared_in_report,unmatched_rows,pairs_merged,cycles_after_merge,nominal_kg_after_merge,nominal_kg_before_merge,error_suspect_records
+1,26,2156,2156,0,0,2156,56056,56056,249
+2,45,2795,2795,0,558,2237,100665,125775,0
+3,45,2721,2721,0,634,2087,93915,122445,0

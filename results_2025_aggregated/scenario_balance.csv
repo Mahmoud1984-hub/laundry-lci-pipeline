@@ -1,0 +1,3 @@
+﻿scenario,heater_electricity_kWh_per_year,diesel_L_per_year,cycles_with_heater_data,cycles_without_heater_data
+cold-water feed,9463,0,3958,366
+hot-water supply (2025),5277,585,3958,366
