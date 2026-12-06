@@ -17,3 +17,9 @@ Open Python workflow that turns Clax DF1 "Cycle Records Report" files and the Cl
 ```bash
 python3 tests/test_smoke.py
 python3 clax_pipeline.py --washer 2=example/washer2_synthetic.txt:45 --chemical example/chemical_synthetic.txt --out out
+
+## Real data workflow
+```bash
+python3 clax_pipeline.py --washer 1=w1.pdf:26 --washer 2=w2.pdf:45 --washer 3=w3.pdf:45 \
+    --chemical Chemical.pdf --year 2025 --out results --gap-max 3 --mode strict
+python3 olca_export.py --results results --out openlca_export
