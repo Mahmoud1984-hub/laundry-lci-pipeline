@@ -23,3 +23,20 @@ python3 clax_pipeline.py --washer 2=example/washer2_synthetic.txt:45 --chemical 
 python3 clax_pipeline.py --washer 1=w1.pdf:26 --washer 2=w2.pdf:45 --washer 3=w3.pdf:45 \
     --chemical Chemical.pdf --year 2025 --out results --gap-max 3 --mode strict
 python3 olca_export.py --results results --out openlca_export
+```
+
+Note: results_2025_aggregated/ holds the aggregated 2025 tables (no record-level data). Raw hospital reports are not published.
+
+Limits
+Recorded weight reflects nominal machine capacity rather than measured load weight.
+
+Dose-column order and split patterns are specific to this installation; inspect chemical_reconciliation.csv (a per-chemical discrepancy above a few percent indicates a mapping mismatch).
+
+Only the Cold Washing split pattern has been tested.
+
+Water, wastewater, motor electricity, drying, and ironing are outside the current inventory boundary.
+
+Licence and citation
+Code licence: MIT (see LICENSE).
+
+Citation: See CITATION.cff or use the "Cite this repository" button on GitHub.
