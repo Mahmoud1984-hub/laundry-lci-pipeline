@@ -17,6 +17,7 @@ Open Python workflow that turns Clax DF1 "Cycle Records Report" files and the Cl
 ```bash
 python3 tests/test_smoke.py
 python3 clax_pipeline.py --washer 2=example/washer2_synthetic.txt:45 --chemical example/chemical_synthetic.txt --out out
+```
 
 ## Real data workflow
 ```bash
